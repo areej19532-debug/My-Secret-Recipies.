@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Coffee Secrets - Official Masterclass</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f5f5dc; color: #3e2723; padding: 20px; line-height: 1.8; text-align: center; }
+        header { background-color: #4e342e; color: #f5f5dc; padding: 60px 20px; border-radius: 0 0 50px 50px; margin-bottom: 50px; }
+        h1 { letter-spacing: 5px; font-size: 3.5em; text-transform: uppercase; margin: 0; }
+        .main-btn { background-color: #6f4e37; color: #fff; padding: 25px; width: 90%; font-size: 24px; border: none; border-radius: 15px; cursor: pointer; margin: 15px 0; font-weight: bold; box-shadow: 0 5px 15px rgba(111, 78, 55, 0.4); outline: none; }
+        .content-area { display: none; background-color: #ede0d4; padding: 30px; border-radius: 20px; margin: 10px auto; max-width: 90%; border: 2px solid #6f4e37; }
+        .sub-btn { background-color: #bcaaa4; color: #3e2723; padding: 15px; width: 100%; margin: 10px 0; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; font-size: 18px; }
+        .details-box { display: none; background: #fff; padding: 35px; margin-top: 10px; border-radius: 15px; text-align: left; border-left: 12px solid #6f4e37; }
+        .urdu-btn { background: #d7ccc8; border: 1px solid #6f4e37; padding: 8px 15px; border-radius: 5px; cursor: pointer; font-size: 0.85em; margin-top: 15px; font-weight: bold; display: block; }
+        .urdu-content { display: none; background: #fdf5e6; padding: 20px; margin-top: 15px; border-radius: 10px; color: #5d4037; text-align: left; direction: ltr; font-style: italic; border-left: 5px solid #6f4e37; }
+        .recipe-item { margin-bottom: 50px; padding-bottom: 30px; border-bottom: 2px dashed #6f4e37; }
+        strong { color: #6f4e37; font-size: 1.5em; display: block; margin-bottom: 12px; text-transform: uppercase; }
+        footer { margin-top: 100px; padding: 60px; background: #3e2723; color: #f5f5dc; border-radius: 50px 50px 0 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>☕ THE COFFEE SECRETS OF SYED'S FAMILY</h1>
+        <p style="font-size: 1.3em;">Complete 45-Chapter Professional Guide</p>
+    </header>
+
+    <!-- EVERYDAY CREAM SECTION -->
+    <button class="main-btn" style="background-color: #d2691e;" onclick="toggle('cream-section')">🌟 SECRET: HOME-MADE MAGIC CREAM</button>
+    <div id="cream-section" class="content-area">
+        <div class="details-box" style="display: block;">
+            <strong>The Professional Cream Formula</strong>
+            Take a Rs. 50 Nestle Everyday milk powder packet. Pour it into a small glass. Add water very slowly, just a few drops at a time, and stir with full force. The powder must not be drowned; it should become a very thick, sticky white paste that clings to the spoon. This thickness is the secret.
+            <button class="urdu-btn" onclick="toggle('u-cream-text')">Read Full Urdu Explanation</button>
+            <div id="u-cream-text" class="urdu-content">
+                Sab se pehle Nestle Everyday ka 50 wala packet glass mein dalein. Paani bohat ehtiyat se qatra qatra shamil karein aur tezi se spoon chalayein. Yaad rakhein paani itna kam hona chahiye ke powder doobay nahi balkay chamach ke sath sakhti se chipakne lagay. Jab ye bilkul gaarha aur thick white paste ban jaye, to ye apki magic cream tayyar hai.
+            </div>
+        </div>
+    </div>
+    <!-- SESSION 2: HOT COFFEE (FULL 15 RECIPES) -->
+    <button class="main-btn" onclick="toggle('hot-section')">🔥 15 ELITE RECIPES OF HOT COFFEE</button>
+    <div id="hot-section" class="content-area">
+        
+        <!-- 1. HAND MADE (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('hot-hand')">1. THE MANUAL CRAFT: HAND-MADE (5 RECIPES)</button>
+        <div id="hot-hand" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>I. Traditional Thick "Phenti" Coffee</strong>
+                Add 2 tsp coffee and 2.5 tsp sugar in a mug. Add exactly 1 tsp boiling water. Whisk with a spoon for 10 minutes until it becomes a thick, pale gold paste that doesn't slide off the spoon. Pour boiling milk from a height.
+                <button class="urdu-btn" onclick="toggle('uhh1')">Read Full Urdu Explanation</button>
+                <div id="uhh1" class="urdu-content">Ek cup mein 2 chamach coffee aur 2.5 chamach cheeni dalein. Is mein sirf 1 chota chamach ubalta pani dal kar 10 minute tak tezi se pantein jab tak ye butter ki tarah gaarha aur sunehri na ho jaye. Phir garam doodh cup mein door se dalein taake foam bane.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>II. Manual Chocolate Lava Hot Brew</strong>
+                Prepare the thick "Phenti" paste first. Melt a milk chocolate bar separately. Mix half of the melted chocolate into your coffee paste. Pour steaming milk slowly to keep the chocolate swirls visible.
+                <button class="urdu-btn" onclick="toggle('uhh2')">Read Full Urdu Explanation</button>
+                <div id="uhh2" class="urdu-content">Pehle coffee ka gaarha paste banayein aur us mein pighli chocolate milayein. Doodh dalne ke baad baki chocolate upar design ke liye dalein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>III. Sugar-Free Stevia Manual Brew</strong>
+                Use 1.5 tsp coffee and 2 sachets of Stevia. Add 1 tsp hot water and whisk for 12 minutes with a fork to create a frothy texture. Mix into milk boiled with a cinnamon stick.
+                <button class="urdu-btn" onclick="toggle('uhh3')">Read Full Urdu Explanation</button>
+                <div id="uhh3" class="urdu-content">Stevia aur coffee mein vanilla dal kar 12 minute tak kante (fork) se pantein aur darchini wale doodh mein milayein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>IV. Classic Cinnamon Hand-Whipped</strong>
+                Mix 2 tsp coffee, sugar, and half tsp cinnamon powder. Whisk for 8 minutes with 1 tsp water. The cinnamon merges with the oils for a deep aroma.
+                <button class="urdu-btn" onclick="toggle('uhh4')">Read Full Urdu Explanation</button>
+                <div id="uhh4" class="urdu-content">Coffee, cheeni aur darchini powder ka paste banayein aur pantein. Doodh ke baad upar cocoa powder chirak dein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>V. Cardamom Desi Manual Roast</strong>
+                Crush 2 green cardamoms and mix seeds with coffee/sugar. Whisk until the paste is extremely thick and fragrant. Add boiling milk for a traditional feel.
+                <button class="urdu-btn" onclick="toggle('uhh5')">Read Full Urdu Explanation</button>
+                <div id="uhh5" class="urdu-content">Elaichi ke danay coffee mein dal kar paste banayein aur pantein. Desi maza lene ke liye garam doodh shamil karein.</div>
+            </div>
+        </div>
+
+        <!-- 2. MACHINE MADE (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('hot-mach')">2. MACHINE PRECISION: TECHNICAL BREWS (5 RECIPES)</button>
+        <div id="hot-mach" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>I. Smooth Machine Almond Brew</strong>
+                Put 1 spoon coffee, 3 spoons sugar, and 2 spoons hot water into the machine mixer. Run for 60 seconds until a smooth cream forms. Add steamed milk and top with crushed roasted almonds.
+                <button class="urdu-btn" onclick="toggle('uhm1')">Read Full Urdu Explanation</button>
+                <div id="uhm1" class="urdu-content">Machine mein 1 chamach coffee, 3 chamach cheeni aur 2 chamach paani dalein. 60 second tak mix karein phir garam doodh aur kute hue badam upar dalein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>II. Temperature Shock Machine Froth</strong>
+                Take boiling hot milk and suddenly add 1 tablespoon of ice-cold water into it. Immediately use the machine's steam wand. The sudden temperature difference creates a very thick foam.
+                <button class="urdu-btn" onclick="toggle('uhm2')">Read Full Urdu Explanation</button>
+                <div id="uhm2" class="urdu-content">Garam doodh mein aik chamach barf jaisa thanda pani dalein aur foran machine frother chalayein. Is se jhaag bohat sakht aur zyada banti hai.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>III. Metabolic Black Espresso (Weight Loss)</strong>
+                Add 1.5 tablespoons of dark black coffee and hot water into the machine. Use the high-speed setting for 30 seconds to break down the natural oils. Drink it without sugar.
+                <button class="urdu-btn" onclick="toggle('uhm3')">Read Full Urdu Explanation</button>
+                <div id="uhm3" class="urdu-content">1.5 chamach black coffee mein ubalta pani dalein aur machine ko full speed par 30 second chalayein. Ye wazan kam karne ke liye behtareen hai.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>IV. Machine Mocha Cream Shot</strong>
+                Mix 1 tbsp cocoa powder with your coffee in the machine chamber. Whisk for 45 seconds. Add warm milk and a splash of vanilla syrup for a professional mocha.
+                <button class="urdu-btn" onclick="toggle('uhm4')">Read Full Urdu Explanation</button>
+                <div id="uhm4" class="urdu-content">Coffee ke sath cocoa powder machine mein dalein aur 45 second chalayein. Phir vanilla aur garam doodh shamil karein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>V. Auto-Froth Double Macchiato</strong>
+                Use the automatic frother twice to create a double layer of stiff foam. Pour the espresso shot slowly through the foam so the white foam stays perfectly on top.
+                <button class="urdu-btn" onclick="toggle('uhm5')">Read Full Urdu Explanation</button>
+                <div id="uhm5" class="urdu-content">Machine frother se do dafa jhaag banayein. Phir coffee ko darmian se ahesta se dalein taake safaid jhaag cup ke upar nazar aaye.</div>
+            </div>
+        </div>
+
+        <!-- 3. BLENDER MADE (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('hot-blend')">3. BLENDER FUSION: FROTHY MIX (5 RECIPES)</button>
+        <div id="hot-blend" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>I. Oreo Hot Crunch Fusion</strong>
+                Add 2 Oreo biscuits, 1 tsp coffee, and 1 cup hot milk into the blender. Pulse for 15 seconds. The biscuit cream thickens the coffee while bits provide a crunch.
+                <button class="urdu-btn" onclick="toggle('uhb1')">Read Full Urdu Explanation</button>
+                <div id="uhb1" class="urdu-content">Blender mein 2 Oreo biscuit, coffee aur garam doodh dalein. 15 second tak blend karein taake biscuit ke chote tukre baqi rahein aur maza aye.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>II. Triple Oreo Choco-Emulsion</strong>
+                Blend 3 Oreos with a shot of hot espresso and 1 tbsp of chocolate syrup. Add hot milk and blend on high speed for 20 seconds. Top with one crushed Oreo.
+                <button class="urdu-btn" onclick="toggle('uhb2')">Read Full Urdu Explanation</button>
+                <div id="uhb2" class="urdu-content">3 Oreo biscuit, coffee aur chocolate syrup ko garam doodh ke sath blender mein tez chalayein. Ye nihayat gaarhi aur meethi coffee banegi.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>III. Ultra Creamy Velvet Blender</strong>
+                Blend hot coffee with 2 tbsp of heavy dairy cream and a small piece of butter. This creates a smooth texture that feels like velvet.
+                <button class="urdu-btn" onclick="toggle('uhb3')">Read Full Urdu Explanation</button>
+                <div id="uhb3" class="urdu-content">Garam coffee mein 2 chamach cream aur thora sa makkhan shamil karke blend karein. Iska texture nihayat mulayam aur creamy hota hai.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>IV. Blender Cloud Foam Master</strong>
+                Pour hot milk and coffee into the blender. Blend at maximum speed until the foam reaches the top of the jar. Pour the foam into a mug first.
+                <button class="urdu-btn" onclick="toggle('uhb4')">Read Full Urdu Explanation</button>
+                <div id="uhb4" class="urdu-content">Doodh aur coffee ko blender mein full speed par chalayein jab tak jag (foam) upar tak na bhar jaye. Pehle jag cup mein dalein phir baqi coffee.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>V. Vanilla Bean Blender Dream</strong>
+                Blend 1 tsp coffee, 1 cup milk, and 1 tsp vanilla extract. High-speed blend for 30 seconds for a rich, aromatic experience.
+                <button class="urdu-btn" onclick="toggle('uhb5')">Read Full Urdu Explanation</button>
+                <div id="uhb5" class="urdu-content">Coffee, doodh aur vanilla essence ko blender mein 30 second tak mix karein. Nihayat khushbudar vanilla coffee tayyar ho jayegi.</div>
+            </div>
+        </div>
+    </div>
+    <!-- SESSION 3: COLD COFFEE (FULL 15 RECIPES) -->
+    <button class="main-btn" onclick="toggle('cold-section')">❄️ 15 REFRESHING RECIPES OF COLD COFFEE</button>
+    <div id="cold-section" class="content-area">
+        
+        <!-- 1. HAND MADE COLD (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('cold-hand')">1. THE MASTER'S COLD CRAFT: HAND-MADE (5 RECIPES)</button>
+        <div id="cold-hand" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>I. The Official "Hold Coffee" (Favorite)</strong>
+                Boil milk and set it aside to cool. In a mug, take 3 tsp sugar, 2 tsp coffee, and 4 tsp water. Whisk with your full force until it becomes thick and solid like butter. Fill more than half of a large mug with ice cubes. Add your whipped coffee butter on top, then slowly pour the boiled milk. 
+                <br><em>*Note: Use once a week for height increasing support!*</em>
+                <button class="urdu-btn" onclick="toggle('uc1')">Read Full Urdu Explanation</button>
+                <div id="uc1" class="urdu-content">Sab se pehle doodh ko achi tarah ubaal kar aik taraf rakh dein taake wo bilkul thanda ho jaye. Ab aik mug mein 3 chamach cheeni, 2 chamach coffee aur 4 chamach pani shamil karein. Isay poori jaan laga kar tab tak pantein jab tak ye makkhan (butter) ki tarah sakht aur gaarha na ho jaye. Aik bare mug ko aadhe se zyada barf ke tukron se bhar dein, phir is ke upar apni phenti hui coffee ka bada scoop dalein aur aakhir mein ubla hua thanda doodh shamil karein. Ye coffee height barhane ke liye nihayat mufeed hai.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>II. Little Layered Chocolate Coffee</strong>
+                Take a glass of normal milk. In a separate glass, melt a Rs. 50 chocolate bar and mix it with a pinch of coffee powder for a dark look. In a big mug, add a spoon of this melted chocolate, fill half with ice, add another layer of chocolate, more ice, and finally add a big scoop of your thick beaten coffee (not black liquid). Pour milk to finish.
+                <button class="urdu-btn" onclick="toggle('uc2')">Read Full Urdu Explanation</button>
+                <div id="uc2" class="urdu-content">Sada doodh lein. Aik alag glass mein 50 wali chocolate pighla kar us mein aik chutki coffee powder milayein taake rang gehra aur premium ho jaye. Ab aik bare mug mein pehle aik chamach pighli hui chocolate dalein, phir aadhi barf bhar dein, phir mazeed chocolate ki layer lagayein aur mazeed barf dalein. Sab se aakhir mein apni phenti hui gaarha coffee ka ek bada chamach dal kar doodh shamil karein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>III. Creamy Layered "Everyday" Special</strong>
+                First, prepare your Home-Made Magic Cream. In a big mug, place a big spoon of whipped coffee paste at the bottom. Add large ice cubes. Pour melted chocolate over the ice. Add more ice. Now add your thick Home-Made Cream layer. Sprinkle some dry coffee powder on top and finally fill the glass with milk.
+                <button class="urdu-btn" onclick="toggle('uc3')">Read Full Urdu Explanation</button>
+                <div id="uc3" class="urdu-content">Sab se pehle hamari batayi hui Nestle Everyday wali magic cream tayyar karein. Mug mein pehle phenti hui coffee paste dalein, phir barf ke bade tukre shamil karein. Is ke upar pighli hui chocolate ki layer lagayein aur mazeed barf dalein. Phir hamari banayi hui thick magic cream ki layer dalein aur thori khushk coffee upar chirak kar doodh se glass bhar dein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>IV. Chocolate Milk Almond Shake Brew</strong>
+                Take hot milk and melt a chocolate bar inside it, shaking them together until perfectly mixed. Add finely cut almonds. In a fresh glass, add your whipped coffee butter, plenty of ice, extra almonds, and then pour the chocolate almond milk over it.
+                <button class="urdu-btn" onclick="toggle('uc4')">Read Full Urdu Explanation</button>
+                <div id="uc4" class="urdu-content">Garam doodh mein chocolate pighla kar unhein achi tarah shake karein jab tak wo mil na jayein. Phir is mein bareek kute hue badam shamil karein. Aik naye glass mein pehle phenti hui gaarha coffee dalein, dher saari barf aur mazeed badam dalein, aur aakhir mein tayyar kiya hua chocolate wala doodh shamil karke enjoy karein.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>V. The Royal Nutty Cold Whisk</strong>
+                Whisk 2 spoons of coffee with sugar until it’s a solid peak. Mix 2 spoons of Nutella with a little warm milk to create a thick syrup. In a mug, pour the Nutella syrup first, add ice, pour cold milk, and top it with a massive scoop of the whipped coffee "butter". Garnish with crushed walnuts.
+                <button class="urdu-btn" onclick="toggle('uc5')">Read Full Urdu Explanation</button>
+                <div id="uc5" class="urdu-content">Coffee aur cheeni ko pantein jab tak wo sakht na ho jaye. Nutella ko thore se garam doodh mein mila kar gaarha syrup banayein. Mug mein pehle Nutella syrup dalein, phir barf aur thanda doodh shamil karein. Sab se upar phenti hui coffee ka aik bada scoop rakh kar akhrot ke tukre chirak dein.</div>
+            </div>
+        </div>
+
+        <!-- 2. MACHINE MADE COLD (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('cold-mach')">2. MACHINE PRECISION COLD (5 RECIPES)</button>
+        <div id="cold-mach" class="details-box">
+            <div class="recipe-item">
+                <strong>I. Machine Iced Cappuccino</strong>
+                Prepare a double shot of espresso using your machine. Take cold milk and use the machine's steam wand to create a thick, cold froth. Pour the espresso over a glass filled with ice and top it with the cold foam.
+                <button class="urdu-btn" onclick="toggle('ucm1')">Read Urdu Explanation</button>
+                <div id="ucm1" class="urdu-content">Machine se espresso ke do shots nikaalein. Thande doodh ko machine ke frother se pantein. Barf wale glass mein coffee dalein aur upar se thanda foam shamil karein.</div>
+            </div>
+            <div class="recipe-item"><strong>II. The Nitro-Style Cold Press:</strong>  take a tall glass and add four to five large ice cubes followed by half a cup of cold water, then you take your espresso machine and add a fresh, bold double shot of espresso directly into that water. To create the magic, you take the machine's steam wand and add it to the mixture, frothing the coffee and water together as if you were steaming milk until the ice partially melts and a thick, velvety cream-like foam forms on top, giving you a cascading nitro effect that you can finally add to your favorite serving mug and enjoy..</div>
+            <div class="recipe-item"><strong>III. Chilled Micro-Foam Macchiato:</strong>   take a small metal pitcher and add half a cup of ice-cold skimmed milk, then you take the machine's steam wand and add air into the milk until it transforms into a very stiff, cold micro-foam. Next, you take a fresh glass and add several ice cubes before you add the cold frothed milk over them, and finally, you take a freshly pulled hot espresso shot from your machine and add it slowly by pouring it right through the center of the foam to create those iconic professional layers.</div>
+            <div class="recipe-item"><strong>IV.  Temperature-Shock Iced Americano:</strong>    take a professional cocktail shaker and add a generous amount of crushed ice, then you take your espresso machine and add a fresh long-shot of espresso directly into the shaker so the heat hits the ice immediately. You then take the lid and add it to the shaker to shake everything vigorously for ten seconds to "shock" the coffee into a cold state without losing aroma, and then you take a serving glass and add fresh ice before you finally add the chilled, frothy mixture into it for a crisp finish.</div>
+            <div class="recipe-item"><strong>V.  Machine-Aerated Iced Mocha:</strong>   take the machine's portafilter and add your premium coffee grounds, then you take a spoon and add one teaspoon of high-quality cocoa powder right on top before you take the machine and add hot water through it to brew a chocolate-infused shot. Once the shot is ready, you take a glass and add ice and cold milk, and then you take that hot mocha-espresso shot and add it slowly to the milk, allowing the machine-blended chocolate and coffee to emulsify perfectly into a rich, dark drink...</div>
+        </div>
+
+        <!-- 3. BLENDER MADE COLD (5 Recipes) -->
+        <button class="sub-btn" onclick="toggle('cold-blend')">3. BLENDER SPEED COLD (5 RECIPES)</button>
+        <div id="cold-blend" class="details-box">
+            <div class="recipe-item">
+                <strong>I. Classic Coffee Frappuccino</strong>
+                Add 1 cup of cold milk, 2 tsp coffee, 3 tsp sugar, and 1 cup of ice cubes into the blender. Blend for 45 seconds until it becomes a thick, snowy slush. Garnish with chocolate syrup.
+                <button class="urdu-btn" onclick="toggle('ucb1')">Read Urdu Explanation</button>
+                <div id="ucb1" class="urdu-content">Blender mein thanda doodh, coffee, cheeni aur barf dalein. Isay 45 second tak blend karein jab tak ye barfani slush na ban jaye. Upar chocolate syrup dalein.</div>
+            </div>
+            <div class="recipe-item"><strong>II. Caramel Iced Blend:</strong> add Coffee in a glass and then add ice and blend that coffee with (coffee) blender to make the coffee thicky and then add caramel sauce in it and fill the mug or glass with milk  then add ice cubes   and enjoy this coffee as a refreshment(suagr is optional).</div>
+            <div class="recipe-item"><strong>III. Java Chip Blender Mix:</strong> take cold milk and blend it for 60 seconds,  melt the Chocolate and take it aside now take a half galss of milk and add beated coffee in it  add ice cubes and then add a big spoon of  melted chocolate blended  it with  the previus cold milk and enjoy your coffee  ( sugar is optional).</div>
+            <div class="recipe-item"><strong>IV.Vanila Ice Coffee :</strong>  add a big scoope of Vanilla Ice Cream in a glass add one  ice cube in it and blend it now add beated  Coffee and normal milk andalso blend it now add some bicuits for decoration on the top and enjoy (you can also add sugar in the milk).</div>
+            <div class="recipe-item"><strong>V. Frozen Mocha Shake:</strong>  add Cocoa powder and milk in a glass and blend them for 120 seconds, add ice cubes and beated coffee and almonds and enjoy (suar is optional)  blended.</div>
+        </div>
+    </div>
+    <!-- SESSION 4: 15 HIDDEN USES OF COFFEE (GLOW & LIFE) -->
+    <button class="main-btn" onclick="toggle('hidden-uses')">✨ 15 HIDDEN USES OF COFFEE (GLOW & LIFE)</button>
+    <div id="hidden-uses" class="content-area">
+        
+        <!-- Face Glowing Secrets (8 Secrets) -->
+        <button class="sub-btn" onclick="toggle('face-glow')">1. FACE GLOWING SECRETS (8 SECRETS)</button>
+        <div id="face-glow" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>1. Natural Skin Brightening Scrub</strong>
+                Mix 1 tablespoon of used coffee grounds with 1 tablespoon of coconut oil. Rub gently on your face in circular motions for 2 to 3 minutes. This removes dead skin cells and reveals an instant natural glow.
+                <button class="urdu-btn" onclick="toggle('uf1')">Read Full Urdu Explanation</button>
+                <div id="uf1" class="urdu-content">Ek chamach coffee powder ko nariyal ke tail (coconut oil) mein milayein. Isay 2 se 3 minute tak chehre par halkay hathon se malein. Ye murda jild ko saaf karke chehre par fori chamak lata hai.</div>
+            </div>
+
+            <div class="recipe-item">
+                <strong>2. Puffy Eyes & Dark Circles Cure</strong>
+                Apply chilled coffee grounds under your eyes for 10-15 minutes. The caffeine shrinks blood vessels, which immediately reduces swelling, puffiness, and the appearance of dark circles.
+                <button class="urdu-btn" onclick="toggle('uf2')">Read Full Urdu Explanation</button>
+                <div id="uf2" class="urdu-content">Thandi coffee ke powder ko aankhon ke neeche 10 se 15 minute ke liye lagayein. Caffeine aankhon ki soojan ko kam karti hai aur kaale halkon (dark circles) ko khatam karne mein madad deti hai.</div>
+            </div>
+
+            <div class="recipe-item"><strong>3. Honey-Coffee Glow Mask:</strong> Coffee + Honey for deep hydration.</div>
+            <div class="recipe-item"><strong>4. Acne Control Scrub:</strong> Fights bacteria and clears pores.</div>
+            <div class="recipe-item"><strong>5. Natural Skin Toner:</strong> Tightens skin and closes pores.</div>
+            <div class="recipe-item"><strong>6. Anti-Aging Pack:</strong> Coffee + Yogurt reduces fine lines.</div>
+            <div class="recipe-item"><strong>7. Smooth Lip Scrub:</strong> Coffee + Sugar for soft pink lips.</div>
+            <div class="recipe-item"><strong>8. Sun Tan Removal:</strong> Clears skin darkening caused by sun.</div>
+        </div>
+
+        <!-- Daily Life Hacks (7 Secrets) -->
+        <button class="sub-btn" onclick="toggle('life-hacks')">2. DAILY LIFE HACKS (7 SECRETS)</button>
+        <div id="life-hacks" class="details-box">
+            
+            <div class="recipe-item">
+                <strong>1. Fridge & Kitchen Deodorizer</strong>
+                Place a bowl of dry used coffee grounds inside your fridge. Coffee naturally absorbs and neutralizes all bad odors, keeping your kitchen and fridge smelling fresh and clean.
+                <button class="urdu-btn" onclick="toggle('ul1')">Read Full Urdu Explanation</button>
+                <div id="ul1" class="urdu-content">Khushk coffee powder ko ek pyali mein bhar kar fridge mein rakhein. Ye tamaam buri boo aur khane ki mehak ko jazb kar leta hai aur fridge ko saaf rakhta hai.</div>
+            </div>
+
+            <div class="recipe-item"><strong>2. Plant Growth Fertilizer:</strong> High nitrogen for acid-loving plants.</div>
+            <div class="recipe-item"><strong>3. Natural Hair Gloss:</strong> Rinse hair with cold brew for extra shine.</div>
+            <div class="recipe-item"><strong>4. Natural Insect Repellent:</strong> Keeps ants and mosquitoes away.</div>
+            <div class="recipe-item"><strong>5. Hand Odor Neutralizer:</strong> Removes garlic and onion smell from hands.</div>
+            <div class="recipe-item"><strong>6. Furniture Scratch Fixer:</strong> Hides marks on dark wooden furniture.</div>
+            <div class="recipe-item"><strong>7. Natural Fabric Dye:</strong> Gives light clothes an antique brown look.</div>
+        </div>
+    </div>
+    <!-- SESSION 5: FINAL FOOTER & INTERACTIVE SYSTEM -->
+    <footer>
+        <p>&copy; 2024 THE COFFEE SECRETS OFFICIAL | Professional Bilingual Guide</p>
+        <p>Created for Coffee Lovers. Mastering the Art of Brewing & Lifestyle.</p>
+    </footer>
+
+    <!-- JavaScript System: Is se saare Buttons khulenge aur band honge -->
+    <script>
+        function toggle(id) {
+            var x = document.getElementById(id);
+            // Agar box pehle se hidden hai ya khali hai to usey dikhao (block), warna chhupa do (none)
+            if (x.style.display === "none" || x.style.display === "") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
